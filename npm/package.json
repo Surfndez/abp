@@ -10,14 +10,14 @@
   "devDependencies": {
     "@types/fs-extra": "^8.0.1",
     "glob": "^7.1.5",
-    "lerna": "^3.18.4",
-    "npm-check-updates": "^11.3.0"
+    "lerna": "^9.0.7",
+    "npm-check-updates": "^20.0.1"
   },
   "dependencies": {
     "commander": "^6.0.0",
     "execa": "^3.4.0",
     "fast-glob": "^3.2.7",
     "fs-extra": "^8.1.0",
-    "semver": "^7.3.5"
+    "semver": "^5.7.2"
   }
 }
